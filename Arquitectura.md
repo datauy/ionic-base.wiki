@@ -12,9 +12,21 @@ Capacitor es un desarrollo de la propia comunidad de Ionic para trabajar mas est
 
 Lo implementamos en forma de componente para mantener la estructura de routing nativa de ionic (en app-routing.module.ts) y es mas reusable.
 
-## Barra de navegación
+## Lenguetas
 
-Hacemos un componente para incluirla fácilmente en cualquier página y poderle pasar la variable de título por ej.
+Implementamos las lengüetas de Ionic. Se crea una página principal de las lengüetas que contiene sub-páginas que son las lenguetas, esto genera una estructura de url tipo /pagina_contenedor/paginas_lenguetas. Se podría llamar ej: /app/mapa, /app/contacto.
+
+## Mapa
+
+Implementamos Leaflet y Leaflet Routing Machine para calcular rutas.
+
+## Servicio generico de conexión a API
+
+Implementamos un servicio para conectar a una API REST que nos permita fácilmente crear modelos y conectarlos a la API. Para esto creamos un modelo base (base.model.ts) y un servicio generico (generic-api.service.ts) extendibles de forma de generar los correspondientes a cada modelo que cremos.
+
+## Buscador
+
+Componente para buscar sobre resultados JSON de la API
 
 ## Otras herramientas
 * https://developers.google.com/web/tools/workbox/
